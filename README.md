@@ -1,4 +1,4 @@
-# Data for Figs. 1 to 5 of "How BBN, the CMB and PTAs can constrain the QCD epoch in the early Universe" (O. Ferreira, arXiv:[XXXX.XXXXX])
+# Data for Figs. 1 to 5 of "How BBN, the CMB and PTAs can constrain the QCD epoch in the early Universe" (O. Ferreira, to be submitted to arXiv.)
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
