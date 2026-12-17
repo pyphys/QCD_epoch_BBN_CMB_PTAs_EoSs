@@ -1,8 +1,8 @@
-# Data for Figs. 1 to 4 of "How BBN, the CMB and PTAs can constrain the QCD epoch in the early Universe" (O. Ferreira, arXiv:[XXXX.XXXXX])
+# Data for Figs. 1 to 5 of "How BBN, the CMB and PTAs can constrain the QCD epoch in the early Universe" (O. Ferreira, arXiv:[XXXX.XXXXX])
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
-This repository contains the data needed to draw Figs. 1 to 4 of the paper, and a notebook, `plot_figures.ipynb`, that
+This repository contains the data needed to draw all figures of the paper (Figs. 1 to 5), and a notebook, `plot_figures.ipynb`, that
 draws them. The notebook reads the files in `data/` and computes only what the plots need: credible regions and
 bands of the equation of state (EoS). It does not recompute the EoSs or the likelihoods.
 
@@ -12,6 +12,8 @@ bands of the equation of state (EoS). It does not recompute the EoSs or the like
 * Fig. 2: credible regions of the lepton flavour asymmetries from NG15, and those expected for an SKA-era pulsar
   timing array.
 * Fig. 3: $w(T)$ of the 140 EoSs of the ensemble, and where the descriptions of QCD are joined.
+* Fig. 5: the EoSs along the directions allowed by BBN + CMB, if these directions continued beyond the region where
+  the constraints have been computed.
 
 Requirements: Python 3 with `numpy`, `scipy` and `matplotlib` (tested with numpy 2.4, scipy 1.17, matplotlib 3.10).
 The notebook runs in less than a minute and needs about 2 GB of memory. It saves the figures to `figures/`.
@@ -31,14 +33,14 @@ The notebook runs in less than a minute and needs about 2 GB of memory. It saves
 
 | File | Content | Used in |
 |---|---|---|
-| `plot_figures.ipynb` | notebook that draws Figs. 1 to 4 | |
+| `plot_figures.ipynb` | notebook that draws Figs. 1 to 5 | |
 | `data/eos_ensemble/` | the EoS ensemble: one table per flavour composition, and `index.csv` | Fig. 3, and Fig. 1 through `eos_w_grid.npz` |
-| `data/eos_w_grid.npz` | $w(T)$ of the ensemble on one temperature grid, on the whole plane | Figs. 1 and 4 |
-| `data/sm_w.csv` | $w(T)$ of the SM at zero chemical potential | Figs. 1, 3 and 4 |
+| `data/eos_w_grid.npz` | $w(T)$ of the ensemble on one temperature grid, on the whole plane | Figs. 1, 4 and 5 |
+| `data/sm_w.csv` | $w(T)$ of the SM at zero chemical potential | Figs. 1, 3, 4 and 5 |
 | `data/ng15_lnL_flavour_plane.npz` | NG15 log-likelihood on the plane, for each $T_{\rm er}$ | Figs. 1 and 4 |
 | `data/pta_posterior_quadrant.npz` | PTA likelihoods on the plane, all other parameters integrated over | Fig. 2 |
-| `data/bbn_cmb_domcke2025_L0.npz` | BBN + CMB grid of Domcke et al. (arXiv:2510.02438), in our variables | Figs. 1, 2 and 4 |
-| `data/pion_condensation.npz` | where pions condense on the plane | Figs. 1, 2 and 4 |
+| `data/bbn_cmb_domcke2025_L0.npz` | BBN + CMB grid of Domcke et al. (arXiv:2510.02438), in our variables | Figs. 1, 2, 4 and 5 |
+| `data/pion_condensation.npz` | where pions condense on the plane | Figs. 1, 2, 4 and 5 |
 
 ### `data/eos_ensemble/`
 
