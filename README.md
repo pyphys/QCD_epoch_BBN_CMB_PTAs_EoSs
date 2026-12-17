@@ -149,9 +149,19 @@ figures are `rmax` = 1. To place a point on the plane, use $s = -\ell_\tau$ and 
 
 ## Attribution
 
-If you use these data or the notebook, please cite the paper: [REFERENCE / INSPIRE texkey]. If you use
-`data/bbn_cmb_domcke2025_L0.npz`, please also cite arXiv:2510.02438 and arXiv:2502.14960.
+If you use these data or the notebook, please cite the paper: [REFERENCE / INSPIRE texkey].
+
+The BBN + CMB results in `data/bbn_cmb_domcke2025_L0.npz` come from the public data of COFLASY
+(github.com/mariofnavarro/COFLASY, branch COFLASY-C, commit 1e5e26e). If you use this file, please cite
+
+* V. Domcke, M. Escudero, M. Fernandez Navarro and S. Sandner, "Lepton Flavour Asymmetries: from the early Universe
+  to BBN", JHEP 06 (2025) 137, arXiv:2502.14960;
+* V. Domcke, M. Escudero, M. Fernandez Navarro and S. Sandner, "A Limit on the Total Lepton Number in the Universe
+  from BBN and the CMB", JCAP 02 (2026) 017, arXiv:2510.02438.
 
 ## License
 
-This repository is distributed under the GNU General Public License v3.0 (see `LICENSE`).
+This repository is distributed under the GNU General Public License v3.0 (see `LICENSE`), except for
+`data/bbn_cmb_domcke2025_L0.npz`. That file contains results of Domcke et al. converted to our variables, and remains
+subject to the terms of its authors. The COFLASY repository has no license file, and its only stated condition is
+the citation of the two papers above.
