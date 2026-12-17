@@ -1,5 +1,7 @@
 # Data for Figs. 1 and 2 of "How BBN, the CMB and PTAs can constrain the QCD epoch in the early Universe" (O. Ferreira, arXiv:[XXXX.XXXXX])
 
+[![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+
 This repository contains the data needed to draw Figs. 1 and 2 of the paper, and a notebook, `plot_figures.ipynb`, that
 draws them. The notebook reads the files in `data/` and computes only what the plots need: credible regions and
 bands of the equation of state (EoS). It does not recompute the EoSs or the likelihoods.
@@ -145,6 +147,11 @@ points there are no BBN + CMB results. If you use this file, please cite arXiv:2
 the grid `l_e` (29,) × `l_tau` (21,) of zero total lepton number. Pions condense where `rmax` ≥ 1; the curves in the
 figures are `rmax` = 1. To place a point on the plane, use $s = -\ell_\tau$ and $d = 2\ell_e + \ell_\tau$.
 
-## Citation
+## Attribution
 
-If you use these data, please cite the paper: [REFERENCE / INSPIRE texkey].
+If you use these data or the notebook, please cite the paper: [REFERENCE / INSPIRE texkey]. If you use
+`data/bbn_cmb_domcke2025_L0.npz`, please also cite arXiv:2510.02438 and arXiv:2502.14960.
+
+## License
+
+This repository is distributed under the GNU General Public License v3.0 (see `LICENSE`).
