@@ -7,11 +7,11 @@ draws them. The notebook reads the files in `data/` and computes only what the p
 bands of the equation of state (EoS). It does not recompute the EoSs or the likelihoods.
 
 * Fig. 1: constraints on the EoS of the QCD epoch, $w(T)=p/\varepsilon$, from BBN + CMB and from the NANOGrav
-  15-year data (NG15), at zero total lepton number, for the normal ordering of the neutrino masses. Calling
-  `figure_1("IH")` in the notebook gives the same figure for the inverted ordering (Fig. 4 of the paper).
+  15-year data (NG15), at zero total lepton number, for the normal ordering of the neutrino masses.
 * Fig. 2: credible regions of the lepton flavour asymmetries from NG15, and those expected for an SKA-era pulsar
   timing array.
 * Fig. 3: $w(T)$ of the 140 EoSs of the ensemble, and where the descriptions of QCD are joined.
+* Fig. 4: as Fig. 1, for the inverted ordering.
 * Fig. 5: the EoSs along the directions allowed by BBN + CMB, if these directions continued beyond the region where
   the constraints have been computed.
 
